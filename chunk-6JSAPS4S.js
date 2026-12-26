@@ -1,0 +1,1 @@
+var c=e=>`/brawlbench/item-art/${encodeURIComponent(typeof e=="string"?e:e.id)}.webp`;function a(e,r){let t=e.currentTarget,n=r.imageUrl||"/brawlbench/brand/brawlbench-icon.png";if(t.dataset.fallbackApplied==="1"){t.onerror=null,t.src="/brawlbench/brand/brawlbench-icon.png";return}t.dataset.fallbackApplied="1",t.src=n}export{c as a,a as b};
