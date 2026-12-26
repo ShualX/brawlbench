@@ -1,0 +1,1 @@
+"use client";import{a}from"./chunk-OKXEKHB2.js";import"./chunk-W5MO4CIH.js";import"./chunk-II2JKTVK.js";import"./chunk-6JSAPS4S.js";import"./chunk-JRVFENRE.js";import"./chunk-JC2BH436.js";export{a as PatchDetailApp};
